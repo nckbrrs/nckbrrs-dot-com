@@ -9,7 +9,15 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://nickbarrs.com"),
   title: { default: "Nick Barrs", template: "%s · Nick Barrs" },
   description,
-  openGraph: { title: "Nick Barrs", description, siteName: "Nick Barrs", type: "website" },
+  openGraph: {
+    title: "Nick Barrs",
+    description,
+    siteName: "Nick Barrs",
+    type: "website",
+    // Set here rather than as app/opengraph-image.gif: that file convention tags GIFs as text/plain.
+    images: [{ url: "/og.gif", type: "image/gif", width: 1200, height: 630 }],
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {
