@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { Hamburger } from "@/components/hamburger";
 import { Logo } from "@/components/logo";
+import { SMILEY_PATHS, SMILEY_VIEWBOX } from "@/components/smiley";
 import { links } from "@/content/links";
 
 export function Menu() {
@@ -14,8 +15,27 @@ export function Menu() {
     <Dialog open={open} onOpenChange={setOpen}>
       <header className="flex h-20 items-end px-6 sm:h-24 md:h-28 md:px-16">
         <div className="flex w-full items-center justify-between">
-          <Link href="/" aria-label="Home">
+          <Link href="/" aria-label="Home" className="group relative block">
             <Logo />
+            {/* On hover the rest of the face fades in around the n, which stays put as the
+                top-left eye. It also plays once on its own, 2.5s after load, so touch screens
+                (no hover) see it too. The face is drawn at the eye's scale: its 571.12 height
+                is 571.12/122.74 of the logo's. */}
+            <svg
+              viewBox={SMILEY_VIEWBOX}
+              className="pointer-events-none absolute top-0 left-0 h-[calc(var(--spacing-logo)*571.12/122.74)] w-auto"
+              fill="currentColor"
+              aria-hidden
+            >
+              {SMILEY_PATHS.slice(1).map((d, i) => (
+                <path
+                  key={d}
+                  d={d}
+                  style={{ transitionDelay: `${i * 60}ms`, animationDelay: `${2500 + i * 60}ms` }}
+                  className="origin-center scale-50 opacity-0 transition-all duration-200 [transform-box:fill-box] group-hover:scale-100 group-hover:opacity-100 motion-safe:animate-wink"
+                />
+              ))}
+            </svg>
           </Link>
           <DialogTrigger
             aria-label={open ? "Close menu" : "Open menu"}

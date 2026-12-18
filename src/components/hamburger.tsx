@@ -1,15 +1,23 @@
-import { cn } from "@/lib/utils";
-
-// Two bars from Nick's logo (300×216.86, bars 66.86 thick with a 24 radius),
-// scaled to an 18px-tall box. Open, each bar thins, moves to the middle and turns 45° into an X.
-const bar = "block w-full origin-center bg-current transition-all duration-200";
+// Three solid squares in a row, sitting on the logo's baseline: the box is as tall as the logo so
+// the header still centers it the same way, and the squares sit at its bottom. Open, the outer two
+// slide into the middle one, the dot grows 1.4×, and a square frame grows around it as the close icon.
+// Everything is in em, and 1em is 5/18 of the logo's height, so the icon tracks the logo: 5px squares
+// 4px apart at the 18px logo, 6px squares 4.8px apart at the desktop 21.6px logo.
+const square = "absolute bottom-0 size-[1em] bg-current transition-all duration-200";
 
 export function Hamburger({ open }: { open: boolean }) {
-  const thickness = open ? "h-1 rounded-[1.44px]" : "h-[5.55px] rounded-[1.99px]";
   return (
-    <span className="flex h-[18px] w-[24.9px] flex-col justify-between" aria-hidden>
-      <span className={cn(bar, thickness, open && "translate-y-[7px] rotate-45")} />
-      <span className={cn(bar, thickness, open && "-translate-y-[7px] -rotate-45")} />
+    <span
+      className="relative block h-logo w-[4.6em] text-[length:calc(var(--spacing-logo)*5/18)]"
+      aria-hidden
+    >
+      <span className={`${square} left-0 ${open ? "translate-x-[1.8em] scale-[1.4]" : ""}`} />
+      <span className={`${square} left-[1.8em] ${open ? "scale-[1.4]" : ""}`} />
+      <span className={`${square} left-[3.6em] ${open ? "-translate-x-[1.8em] scale-[1.4]" : ""}`} />
+      {/* Frame: 3.4em across with a 0.4em border, centered on the middle square (0.6em clear of the grown dot). */}
+      <span
+        className={`absolute -bottom-[1.2em] left-[0.6em] size-[3.4em] border-[length:0.4em] border-current transition-all duration-200 ${open ? "scale-100 opacity-100" : "scale-50 opacity-0"}`}
+      />
     </span>
   );
 }
