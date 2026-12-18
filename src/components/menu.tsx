@@ -15,7 +15,7 @@ export function Menu() {
     <Dialog open={open} onOpenChange={setOpen}>
       <header className="flex h-20 items-end px-6 sm:h-24 md:h-28 md:px-16">
         <div className="flex w-full items-center justify-between">
-          <Link href="/" aria-label="Home" className="group relative block">
+          <Link href="/" aria-label="Home" className="group relative z-60 block">
             <Logo />
             {/* On hover the rest of the face fades in around the n, which stays put as the
                 top-left eye. It also plays once on its own, 2.5s after load, so touch screens
