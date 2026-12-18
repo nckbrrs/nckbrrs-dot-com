@@ -14,9 +14,9 @@ export function Hamburger({ open }: { open: boolean }) {
       <span className={`${square} left-0 ${open ? "translate-x-[1.8em] scale-[1.4]" : ""}`} />
       <span className={`${square} left-[1.8em] ${open ? "scale-[1.4]" : ""}`} />
       <span className={`${square} left-[3.6em] ${open ? "-translate-x-[1.8em] scale-[1.4]" : ""}`} />
-      {/* Frame: 3.4em across with a 0.4em border, centered on the middle square (0.6em clear of the grown dot). */}
+      {/* Frame: 3.4em across with a 0.5em border, centered on the middle square, 0.5em clear of the grown dot (border = gap). */}
       <span
-        className={`absolute -bottom-[1.2em] left-[0.6em] size-[3.4em] border-[length:0.4em] border-current transition-all duration-200 ${open ? "scale-100 opacity-100" : "scale-50 opacity-0"}`}
+        className={`absolute -bottom-[1.2em] left-[0.6em] size-[3.4em] border-[length:0.5em] border-current transition-all duration-200 ${open ? "scale-100 opacity-100" : "scale-50 opacity-0"}`}
       />
     </span>
   );
