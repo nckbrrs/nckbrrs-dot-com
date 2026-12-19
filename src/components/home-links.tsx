@@ -29,7 +29,7 @@ export function HomeLinks() {
     <nav
       aria-label="Links"
       className={cn(
-        "mt-10 flex translate-y-1 items-end self-end gap-0.5 rounded-full bg-background/70 px-2 py-1.5 sm:fixed sm:bottom-8 sm:left-1/2 sm:mt-0 sm:-translate-x-1/2 sm:translate-y-0 sm:gap-1 sm:px-3 sm:py-2.5 shadow-[0_8px_30px_rgba(33,33,33,0.08)] ring-1 ring-foreground/10 backdrop-blur-md",
+        "mt-10 flex translate-y-2 items-end self-end gap-0.5 rounded-full bg-background/70 px-2 py-1.5 sm:fixed sm:bottom-8 sm:left-1/2 sm:mt-0 sm:-translate-x-1/2 sm:translate-y-0 sm:gap-1 sm:px-3 sm:py-2.5 shadow-[0_8px_30px_rgba(33,33,33,0.08)] ring-1 ring-foreground/10 backdrop-blur-md",
         "animate-in fade-in slide-in-from-bottom-6 fill-mode-backwards delay-700 [animation-duration:700ms] ease-out",
       )}
     >
