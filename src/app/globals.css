@@ -22,19 +22,18 @@
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) * 1.4);
-  --animate-float: float 6s ease-in-out infinite;
   --animate-breathe: breathe 9s ease-in-out infinite;
   --animate-wink: wink 2.4s backwards;
 }
 
-/* The logo's (and hamburger's) height, and how far in its left stem (the leg) sits: page content
+/* The logo's height, and how far in its left stem (the leg) sits: page content
    lines up on the leg. The n's stem starts at its left edge, x = 0. */
 @theme {
   --spacing-logo: 18px;
   --spacing-leg: 0px;
 }
 
-/* A touch bigger on desktop (1.2×). The hamburger is sized from this too. */
+/* A touch bigger on desktop (1.2×). */
 @media (width >= 64rem) {
   :root {
     --spacing-logo: 21.6px;
@@ -57,12 +56,6 @@
   50% {
     --hole: 30%;
     opacity: 0.12;
-  }
-}
-
-@keyframes float {
-  50% {
-    transform: translateY(-10px);
   }
 }
 

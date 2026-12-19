@@ -2,6 +2,7 @@
 
 import { motion } from "motion/react";
 import { HeroName } from "@/components/hero-name";
+import { HomeLinks } from "@/components/home-links";
 import { NounBubble } from "@/components/noun-bubble";
 
 export default function Home() {
@@ -21,6 +22,8 @@ export default function Home() {
           living and working in New York City.
         </span>
       </motion.p>
+      <HomeLinks />
     </main>
   );
 }
+

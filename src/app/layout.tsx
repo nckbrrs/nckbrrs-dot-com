@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { AsciiBackground } from "@/components/ascii-background";
-import { Menu } from "@/components/menu";
+import { Header } from "@/components/header";
 
 const description = "Professional software engineer and amateur creative in NYC.";
 
@@ -29,7 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className="h-full">
       <body className="flex min-h-full flex-col">
         <AsciiBackground />
-        <Menu />
+        <Header />
         {children}
       </body>
     </html>
