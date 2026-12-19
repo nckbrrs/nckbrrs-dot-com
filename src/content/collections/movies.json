@@ -1,0 +1,76 @@
+[
+  {
+    "id": "past-lives",
+    "title": "Past Lives",
+    "year": 2023,
+    "director": "Celine Song",
+    "watched": "2026-11-02",
+    "note": "Placeholder note.",
+    "tags": [
+      "drama"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/past-lives/600/900",
+      "alt": "Past Lives cover (placeholder)"
+    }
+  },
+  {
+    "id": "the-thing",
+    "title": "The Thing",
+    "year": 1982,
+    "director": "John Carpenter",
+    "watched": "2026-10-31",
+    "tags": [
+      "horror",
+      "rewatch"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/the-thing/600/900",
+      "alt": "The Thing cover (placeholder)"
+    }
+  },
+  {
+    "id": "perfect-days",
+    "title": "Perfect Days",
+    "year": 2023,
+    "director": "Wim Wenders",
+    "watched": "2026-09-12",
+    "tags": [
+      "drama"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/perfect-days/600/900",
+      "alt": "Perfect Days cover (placeholder)"
+    }
+  },
+  {
+    "id": "heat",
+    "title": "Heat",
+    "year": 1995,
+    "director": "Michael Mann",
+    "watched": "2026-07-04",
+    "note": "Placeholder note.",
+    "tags": [
+      "crime",
+      "rewatch"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/heat/600/900",
+      "alt": "Heat cover (placeholder)"
+    }
+  },
+  {
+    "id": "spirited-away",
+    "title": "Spirited Away",
+    "year": 2001,
+    "director": "Hayao Miyazaki",
+    "watched": "2025-12-20",
+    "tags": [
+      "animation"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/spirited-away/600/900",
+      "alt": "Spirited Away cover (placeholder)"
+    }
+  }
+]

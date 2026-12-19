@@ -1,0 +1,82 @@
+[
+  {
+    "id": "the-overstory",
+    "title": "The Overstory",
+    "year": 2018,
+    "author": "Richard Powers",
+    "status": "reading",
+    "started": "2026-11-20",
+    "tags": [
+      "fiction"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/the-overstory/600/900",
+      "alt": "The Overstory cover (placeholder)"
+    }
+  },
+  {
+    "id": "piranesi",
+    "title": "Piranesi",
+    "year": 2020,
+    "author": "Susanna Clarke",
+    "status": "read",
+    "started": "2026-09-14",
+    "finished": "2026-09-30",
+    "note": "Placeholder note.",
+    "tags": [
+      "fiction",
+      "fantasy"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/piranesi/600/900",
+      "alt": "Piranesi cover (placeholder)"
+    }
+  },
+  {
+    "id": "tomorrow-and-tomorrow",
+    "title": "Tomorrow, and Tomorrow, and Tomorrow",
+    "year": 2022,
+    "author": "Gabrielle Zevin",
+    "status": "read",
+    "finished": "2026-05-18",
+    "tags": [
+      "fiction",
+      "games"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/tomorrow-and-tomorrow/600/900",
+      "alt": "Tomorrow, and Tomorrow, and Tomorrow cover (placeholder)"
+    }
+  },
+  {
+    "id": "the-design-of-everyday-things",
+    "title": "The Design of Everyday Things",
+    "year": 1988,
+    "author": "Don Norman",
+    "status": "read",
+    "finished": "2025-11-03",
+    "tags": [
+      "design",
+      "nonfiction"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/the-design-of-everyday-things/600/900",
+      "alt": "The Design of Everyday Things cover (placeholder)"
+    }
+  },
+  {
+    "id": "middlemarch",
+    "title": "Middlemarch",
+    "year": 1871,
+    "author": "George Eliot",
+    "status": "want to read",
+    "tags": [
+      "fiction",
+      "classic"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/middlemarch/600/900",
+      "alt": "Middlemarch cover (placeholder)"
+    }
+  }
+]

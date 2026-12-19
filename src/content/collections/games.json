@@ -1,0 +1,101 @@
+[
+  {
+    "id": "elden-ring",
+    "title": "Elden Ring",
+    "year": 2022,
+    "platform": "PS5",
+    "playthrough": "playing",
+    "ownership": "owned",
+    "cover": {
+      "src": "https://picsum.photos/seed/elden-ring/600/800",
+      "alt": "Elden Ring cover (placeholder)"
+    },
+    "note": "Placeholder note. Somewhere in the Altus Plateau.",
+    "tags": [
+      "soulslike",
+      "open world"
+    ]
+  },
+  {
+    "id": "hollow-knight",
+    "title": "Hollow Knight",
+    "year": 2017,
+    "platform": "Switch",
+    "playthrough": "100%",
+    "ownership": "owned",
+    "finished": "2026-08-14",
+    "cover": {
+      "src": "https://picsum.photos/seed/hollow-knight/600/800",
+      "alt": "Hollow Knight cover (placeholder)"
+    },
+    "tags": [
+      "metroidvania",
+      "indie"
+    ]
+  },
+  {
+    "id": "outer-wilds",
+    "title": "Outer Wilds",
+    "year": 2019,
+    "platform": "PC",
+    "playthrough": "beaten",
+    "ownership": "owned",
+    "finished": "2026-03-02",
+    "cover": {
+      "src": "https://picsum.photos/seed/outer-wilds/600/800",
+      "alt": "Outer Wilds cover (placeholder)"
+    },
+    "note": "Placeholder note.",
+    "tags": [
+      "exploration",
+      "indie"
+    ]
+  },
+  {
+    "id": "disco-elysium",
+    "title": "Disco Elysium",
+    "year": 2019,
+    "platform": "PC",
+    "playthrough": "dropped",
+    "ownership": "owned",
+    "cover": {
+      "src": "https://picsum.photos/seed/disco-elysium/600/800",
+      "alt": "Disco Elysium cover"
+    },
+    "tags": [
+      "rpg",
+      "roguelike"
+    ]
+  },
+  {
+    "id": "tears-of-the-kingdom",
+    "title": "Tears of the Kingdom",
+    "year": 2023,
+    "platform": "Switch",
+    "playthrough": "unplayed",
+    "ownership": "owned",
+    "cover": {
+      "src": "https://picsum.photos/seed/tears-of-the-kingdom/600/800",
+      "alt": "Tears of the Kingdom cover (placeholder)"
+    },
+    "tags": [
+      "open world"
+    ]
+  },
+  {
+    "id": "hades-ii",
+    "title": "Hades II",
+    "year": 2025,
+    "platform": "PC",
+    "playthrough": "unplayed",
+    "ownership": "wishlist",
+    "cover": {
+      "src": "https://picsum.photos/seed/hades-ii/600/800",
+      "alt": "Hades II cover (placeholder)"
+    },
+    "tags": [
+      "roguelike",
+      "indie"
+    ]
+  }
+]

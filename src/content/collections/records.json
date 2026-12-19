@@ -1,0 +1,78 @@
+[
+  {
+    "id": "rumours",
+    "title": "Rumours",
+    "year": 1977,
+    "artist": "Fleetwood Mac",
+    "ownership": "owned",
+    "acquired": "2026-06-02",
+    "note": "Placeholder note.",
+    "tags": [
+      "rock"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/rumours/700/700",
+      "alt": "Rumours cover (placeholder)"
+    }
+  },
+  {
+    "id": "blonde",
+    "title": "Blonde",
+    "year": 2016,
+    "artist": "Frank Ocean",
+    "ownership": "owned",
+    "acquired": "2026-02-11",
+    "tags": [
+      "r&b"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/blonde/700/700",
+      "alt": "Blonde cover (placeholder)"
+    }
+  },
+  {
+    "id": "in-rainbows",
+    "title": "In Rainbows",
+    "year": 2007,
+    "artist": "Radiohead",
+    "ownership": "owned",
+    "acquired": "2025-12-24",
+    "tags": [
+      "rock",
+      "gift"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/in-rainbows/700/700",
+      "alt": "In Rainbows cover (placeholder)"
+    }
+  },
+  {
+    "id": "kind-of-blue",
+    "title": "Kind of Blue",
+    "year": 1959,
+    "artist": "Miles Davis",
+    "ownership": "wishlist",
+    "tags": [
+      "jazz"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/kind-of-blue/700/700",
+      "alt": "Kind of Blue cover (placeholder)"
+    }
+  },
+  {
+    "id": "aja",
+    "title": "Aja",
+    "year": 1977,
+    "artist": "Steely Dan",
+    "ownership": "wishlist",
+    "tags": [
+      "rock",
+      "jazz"
+    ],
+    "cover": {
+      "src": "https://picsum.photos/seed/aja/700/700",
+      "alt": "Aja cover (placeholder)"
+    }
+  }
+]
