@@ -94,6 +94,11 @@
   --radius: 0.625rem;
 }
 
+/* The homepage is sized to fit the screen; don't let a swipe rubber-band it on phones. */
+html:has(main[data-fit]) {
+  overscroll-behavior: none;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
